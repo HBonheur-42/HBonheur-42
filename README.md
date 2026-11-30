@@ -47,7 +47,7 @@ I enjoy understanding how software works, solving programming problems, explorin
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat&logo=cisco&logoColor=white" />
 </p>
-**Currently Exploring**
+## Currently Exploring
 
 - Python for AI and Machine Learning
 - Backend development
@@ -67,15 +67,6 @@ Here are some areas of projects I work on:
 - Technology solutions addressing practical challenges.
 - Exploring the intersection of software and intelligent systems.
 
-## 📚 Currently Learning
-
-- JavaScript and DOM manipulation.
-- Functions, objects, arrays and programming concepts.
-- PHP and backend programming.
-- C++ and problem-solving.
-- APIs and how software systems communicate.
-- Foundations of Artificial Intelligence and Machine Learning.
-
 ## 💡 My Principles
 
 - Understand the problem before building the solution.
@@ -84,14 +75,6 @@ Here are some areas of projects I work on:
 - Build projects that solve meaningful problems.
 - Experiment, test, identify mistakes and improve.
 - Keep learning as technology evolves.
-
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent)
-
----
 
 ### Building. Learning. Experimenting. Improving. 🚀
 
