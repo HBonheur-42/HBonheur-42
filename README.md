@@ -47,7 +47,8 @@ I enjoy understanding how software works, solving programming problems, explorin
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat&logo=cisco&logoColor=white" />
 </p>
-## Currently Exploring
+
+## 🔭 Currently Exploring
 
 - Python for AI and Machine Learning
 - Backend development
